@@ -154,7 +154,7 @@ async def call_openclaw(message: str, session_id: str, speaker: str) -> str:
         openclaw,
         "agent",
         "--message", contextualized_message,
-        "--session-id", session_id,
+        "--session", session_id,
         "--agent", CLAWDBOT_AGENT,
         "--timeout", str(CLAWDBOT_TIMEOUT),
         "--json",
